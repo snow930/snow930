@@ -1,0 +1,27 @@
+name: Sync Latest Blog Posts to Profile README
+
+on:
+  schedule:
+    # 每天 UTC 01:00（北京时间 09:00）自动同步主站最新文章
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Pull latest posts from snow930.github.io RSS
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://snow930.github.io/rss.xml"
+          max_post_count: 6
+          commit_message: "chore: 同步个人门户最新技术文章"
+          comment_tag_name: "BLOG-POST-LIST"
+          disable_html_encoding: true
