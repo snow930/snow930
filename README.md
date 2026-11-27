@@ -38,6 +38,8 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
+- [X99 平台双 AMD 显卡（RX 7900 XT + RX 6800 XT）ROCm 10.1.0 异构联合推理评测报告](https://snow930.github.io/blog/x99-dual-gpu-rocm10-llm-benchmark/)
+- [X99 DDR3 四通道 1867 + RX 7900 XT 20G：Strata 跑 Qwen3.8-Flash-Next 极限性能实测](https://snow930.github.io/blog/x99-7900xt-strata-qwen-benchmark/)
 - [华南金牌 X99-TF 魔改 BIOS 实战：从 V3.0 鸡血调压到 V6.0 原生 ReBAR 移植](https://snow930.github.io/blog/x99-tf-modded-bios-guide/)
 - [TVBoxNG 折腾与使用交流指南](https://snow930.github.io/blog/tvboxng-guide/)
 - [打造高可用多后端视觉 MCP 服务：reasonix-vision-multi 设计笔记](https://snow930.github.io/blog/reasonix-vision-multi-mcp/)
