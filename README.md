@@ -11,9 +11,9 @@
 
 ## 核心折腾方向
 
-- **X99 硬件与 BIOS 定制**：华南金牌 X99-TF 双语菜单、全动态鸡血、IA/CLR 独立调压与原生 ReBAR 跨代移植实测
+- **X99 硬件与 BIOS 定制**：华南金牌 X99-TF / X99-XD3 / X99-T / 火神革命 X99 双语菜单、全动态鸡血、IA/CLR 独立调压与原生 ReBAR 跨代移植实测
+- **本地部署交流（本地大模型）**：X99 + AMD ROCm 10 异构双卡（RX 7900 XT + RX 6800 XT）本地大模型推理实测、Strata / `llama-server` 性能观测与 MCP 工具开发
 - **TVBoxNG**：TV 端与多端影音播放折腾、配置经验整理与同好使用交流
-- **AI / MCP 与开发工具**：Model Context Protocol 多后端视觉服务、DeepSeek Harness (DSH) 与 ZCode 会话性能监控及自动路由插件生态
 - **效率与影音插件**：桌面音乐客户端扩展与日常实用小工具开发
 
 ---
@@ -22,11 +22,11 @@
 
 | 方向 | 项目 | 简介 |
 | :--- | :--- | :--- |
-| 硬件 / BIOS | [X99-TF-Bilingual-Modded-BIOS](https://github.com/snow930/X99-TF-Bilingual-Modded-BIOS) | 华南金牌 X99-TF 双语全动态鸡血 + IA/CLR 独立调压 + ReBAR 魔改 BIOS 套件（含 V3.0 稳定版与 V6.0 原生 ReBAR 移植版） |
+| 硬件 / BIOS | [X99-TF-Bilingual-Modded-BIOS](https://github.com/snow930/X99-TF-Bilingual-Modded-BIOS) | 华南金牌 X99 系列双语全动态鸡血 + IA/CLR 独立调压 + ReBAR 魔改 BIOS 套件（V3.0 / V6.0 原生 ReBAR / 多板型支持） |
+| 本地大模型 | [qwen3.8-flash-next-test](https://github.com/snow930/qwen3.8-flash-next-test) | X99 + AMD ROCm 10 异构双卡本地大模型极限评测（突破 80.2 tok/s）与原生 SVG 动画在线体验 |
 | 影音插件 | [MoeKoeMusic-music-download-plugin](https://github.com/snow930/MoeKoeMusic-music-download-plugin) | MoeKoeMusic 一键下载当前播放音乐插件，支持多音质选择、流式进度、歌词与封面同步保存 |
-| AI / MCP | [reasonix-vision-multi](https://github.com/snow930/reasonix-vision-multi) | 多模型 / 多供应商视觉识图 MCP Server，支持故障自动切换与状态持久化 |
-| Agent 工具 | [dsh-turn-metrics](https://github.com/snow930/dsh-turn-metrics) / [zcode-turn-metrics](https://github.com/snow930/zcode-turn-metrics) | 会话级 TTFT / Prefill / Decode 性能指标插件，支持关联本地 `llama-server` 硬件级吞吐与推测解码统计 |
-| Agent 工具 | [dsh-team-auto-router](https://github.com/snow930/dsh-team-auto-router) & [dsh-self-upgrade](https://github.com/snow930/dsh-self-upgrade) | DeepSeek Harness 复杂任务自动建队路由与 Web GUI 一键自升级插件 |
+| 本地部署工具 | [dsh-turn-metrics](https://github.com/snow930/dsh-turn-metrics) / [zcode-turn-metrics](https://github.com/snow930/zcode-turn-metrics) | 会话级 TTFT / Prefill / Decode 性能指标插件，支持关联本地 `llama-server` 硬件级吞吐与推测解码统计 |
+| 本地部署工具 | [reasonix-vision-multi](https://github.com/snow930/reasonix-vision-multi) | 多模型 / 多供应商视觉识图 MCP Server，支持故障自动切换与状态持久化 |
 | 技术门户 | [snow930.github.io](https://github.com/snow930/snow930.github.io) | 本人技术门户与同好交流站源码（Astro + Pagefind + Waline + GitHub Discussions） |
 
 > 更多项目介绍（含 TVBoxNG 专题与非公开工程案例展示）请访问 [项目作品集 →](https://snow930.github.io/projects/)
