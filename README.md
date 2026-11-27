@@ -41,6 +41,7 @@
 - [华南金牌 X99-TF 魔改 BIOS 实战：从 V3.0 鸡血调压到 V6.0 原生 ReBAR 移植](https://snow930.github.io/blog/x99-tf-modded-bios-guide/)
 - [TVBoxNG 折腾与使用交流指南](https://snow930.github.io/blog/tvboxng-guide/)
 - [打造高可用多后端视觉 MCP 服务：reasonix-vision-multi 设计笔记](https://snow930.github.io/blog/reasonix-vision-multi-mcp/)
+- [MoeKoeMusic 一键下载插件开发笔记：流式下载、多音质与歌词封面同步](https://snow930.github.io/blog/moekoe-music-plugin-notes/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
