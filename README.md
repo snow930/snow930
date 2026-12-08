@@ -4,14 +4,14 @@
 
 这里汇总了我的开源项目、工具插件与技术折腾记录；完整专栏文章、项目作品集与同好交流区（支持图文评论与附件分享）请访问个人技术门户：
 
-👉 **个人技术门户**：[https://snow930.github.io](https://snow930.github.io)  
-💬 **同好交流社区（X99 / TVBoxNG / 工具交流）**：[前往 GitHub Discussions 交流与上传附件](https://github.com/snow930/snow930.github.io/discussions)
+👉 **Snow X99 门户 & 个人技术站**：[https://snow930.github.io](https://snow930.github.io)（[固件库](https://snow930.github.io/boards/) · [刷机教程](https://snow930.github.io/guides/) · [更新公告](https://snow930.github.io/changelog/)）  
+💬 **同好交流社区（X99 实测打卡 / TVBoxNG / 工具交流）**：[前往 GitHub Discussions 交流与上传附件](https://github.com/snow930/snow930.github.io/discussions)
 
 ---
 
 ## 核心折腾方向
 
-- **X99 硬件与 BIOS 定制**：华南金牌 X99-TF / X99-XD3 / X99-T / 火神革命 X99 双语菜单、全动态鸡血、IA/CLR 独立调压与原生 ReBAR 跨代移植实测
+- **X99 硬件与 BIOS 定制（[SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS)）**：覆盖 10 大品牌 / 38 款主板 / 39 套方案（华南、精粤、昂迅、科脑、劲鲨等），主打全量双语 0 缺字、全动态鸡血与 IA/CLR/SA 调压、隐藏菜单解锁、原生 ReBAR 开箱即用及 `_DEF` 老卡兼容一键刷写套件
 - **本地部署交流（本地大模型）**：X99 + AMD ROCm 10 异构双卡（RX 7900 XT + RX 6800 XT）本地大模型推理实测、Strata / `llama-server` 性能观测与 MCP 工具开发
 - **TVBoxNG**：TV 端与多端影音播放折腾、配置经验整理与同好使用交流
 - **效率与影音插件**：桌面音乐客户端扩展与日常实用小工具开发
@@ -22,7 +22,7 @@
 
 | 方向 | 项目 | 简介 |
 | :--- | :--- | :--- |
-| 硬件 / BIOS | [X99-TF-Bilingual-Modded-BIOS](https://github.com/snow930/X99-TF-Bilingual-Modded-BIOS) | 华南金牌 X99 系列双语全动态鸡血 + IA/CLR 独立调压 + ReBAR 魔改 BIOS 套件（V3.0 / V6.0 原生 ReBAR / 多板型支持） |
+| 硬件 / BIOS | [SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS) | Snow X99 定制 BIOS 系列（10 品牌 / 38 款主板 / 39 套方案）：中英双语 0 缺字、全动态鸡血 + IA/CLR/SA 调压、原生 ReBAR、一键刷写与 `_DEF` 老卡兼容 |
 | 本地大模型 | [qwen3.8-flash-next-test](https://github.com/snow930/qwen3.8-flash-next-test) | X99 + AMD ROCm 10 异构双卡本地大模型极限评测（突破 80.2 tok/s）与原生 SVG 动画在线体验 |
 | 影音插件 | [MoeKoeMusic-music-download-plugin](https://github.com/snow930/MoeKoeMusic-music-download-plugin) | MoeKoeMusic 一键下载当前播放音乐插件，支持多音质选择、流式进度、歌词与封面同步保存 |
 | 本地部署工具 | [dsh-turn-metrics](https://github.com/snow930/dsh-turn-metrics) / [zcode-turn-metrics](https://github.com/snow930/zcode-turn-metrics) | 会话级 TTFT / Prefill / Decode 性能指标插件，支持关联本地 `llama-server` 硬件级吞吐与推测解码统计 |
