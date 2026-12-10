@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
+- [[SnowMod] 科脑 ZX-X99D3 V2.0 (X99D3201) · 中英对照全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Koenao-ZX-X99D3-V2.0-X99D3201)
 - [[SnowMod] 科脑 X99-EV3 V1.23 · 中英对照全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99-EV3-V1.23)
 - [[SnowMod] 劲鲨 JINGSHA X99 V1.0（KLX99018）· 双语全动态鸡血 + 双路伴随同步 + 移植原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Jingsha-X99-V1.0)
 - [[SnowMod] 精粤 JGINYUE X99M-H D3（X99H8816）· 双语全动态鸡血 + IA/CLR/SA 调压 + 重定位原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99M-H-D3/)
 - [[SnowMod] 精粤 JGINYUE X99M GAMING D4（X9MPA002）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99M-GAMING-D4/)
 - [[SnowMod] 华南金牌 X99-T8 GAMING V2.0（G3X99916）· 双语全动态鸡血 + IA/CLR/SA 调压 + 移植原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99-T8-V2.0)
-- [[SnowMod] 爱国者 aigo X99-D3MAX（X9MD3001）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Aigo-X99-D3MAX/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
