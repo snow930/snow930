@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
+- [[SnowMod] 昂迅 ANGXUN X99-A3 V1.2（X99A3004）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Angxun-X99-A3-V1.2)
+- [[SnowMod] 科脑 KOENAO ZX-X99D3 V2.0（JX9D3205）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Koenao-ZX-X99D3-V2.0)
+- [[SnowMod] 黑金刚 KINGBOX X99Ultra-D3（X9UD3001 · 仅 8MB BIOS 区）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Kingbox-X99-Ultra-D3/)
+- [[SnowMod] 华南金牌 X99-TF V6.0（HN368001）· 双语全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99-TF-V6.0)
 - [[SnowMod] 华南金牌 HUANANZHI X99-F8D V2.0 双路（X9F8D006）· 双语全动态鸡血 + 双路同步 + 移植原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Huananzhi-X99-F8D-V2.0)
 - [[SnowMod] 科脑 KOENAO ZX-99EV3 V2.0（99EV3408）· 中英对照全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Koenao-X99-EV3-V2.0)
-- [[SnowMod] 科脑 ZX-X99D3 V2.0 (X99D3201) · 中英对照全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Koenao-ZX-X99D3-V2.0-X99D3201)
-- [[SnowMod] 科脑 X99-EV3 V1.23 · 中英对照全动态鸡血 + IA/CLR/SA 调压 + 原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99-EV3-V1.23)
-- [[SnowMod] 劲鲨 JINGSHA X99 V1.0（KLX99018）· 双语全动态鸡血 + 双路伴随同步 + 移植原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-Jingsha-X99-V1.0)
-- [[SnowMod] 精粤 JGINYUE X99M-H D3（X99H8816）· 双语全动态鸡血 + IA/CLR/SA 调压 + 重定位原生 ReBAR（⚠️ 暂未实机测试）](https://snow930.github.io/changelog/#release-X99M-H-D3/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
