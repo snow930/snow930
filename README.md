@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
+- [[SnowMod] X99-AD4-V2.3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-AD4-V2.3)
+- [故障排查与回退：黑屏、ReBAR、清 CMOS 和 CH341A](https://snow930.github.io/guides/04-troubleshooting-recovery/)
 - [[SnowMod] Aigo-X99L-D3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Aigo-X99L-D3/)
 - [[SnowMod] X99-TF-V1.1 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-TF-V1.1)
 - [[SnowMod] X99-8M-T-V1.3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-8M-T-V1.3)
 - [[SnowMod] Yingjie-ZX-X99D3M-V2.1 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Yingjie-ZX-X99D3M-V2.1)
-- [[SnowMod] HSGM-X99-YF3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-HSGM-X99-YF3/)
-- [[SnowMod] X99-TITANIUM-D4-V1.21 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-TITANIUM-D4-V1.21)
 <!-- BLOG-POST-LIST:END -->
 
 ---
