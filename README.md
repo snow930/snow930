@@ -11,7 +11,7 @@
 
 ## 核心折腾方向
 
-- **X99 硬件与 BIOS 定制（[SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS)）**：覆盖 10 大品牌 / 38 款主板 / 39 套方案（华南、精粤、昂迅、科脑、劲鲨等），主打全量双语 0 缺字、全动态鸡血与 IA/CLR/SA 调压、隐藏菜单解锁、原生 ReBAR 开箱即用及 `_DEF` 老卡兼容一键刷写套件
+- **X99 硬件与 BIOS 定制（[SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS)）**：覆盖 10 大品牌 / 38 款主板 / 39 套方案（华南、精粤、昂迅、科脑、劲鲨等），主打专为玩家重构的中英对照与批注菜单、全动态鸡血与 IA/CLR/SA 调压、隐藏菜单解锁、原生 ReBAR 开箱即用及 `_DEF` 老卡兼容一键刷写套件
 - **本地部署交流（本地大模型）**：X99 + AMD ROCm 10 异构双卡（RX 7900 XT + RX 6800 XT）本地大模型推理实测、Strata / `llama-server` 性能观测与 MCP 工具开发
 - **TVBoxNG**：TV 端与多端影音播放折腾、配置经验整理与同好使用交流
 - **效率与影音插件**：桌面音乐客户端扩展与日常实用小工具开发
@@ -22,7 +22,7 @@
 
 | 方向 | 项目 | 简介 |
 | :--- | :--- | :--- |
-| 硬件 / BIOS | [SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS) | Snow X99 定制 BIOS 系列（10 品牌 / 38 款主板 / 39 套方案）：中英双语 0 缺字、全动态鸡血 + IA/CLR/SA 调压、原生 ReBAR、一键刷写与 `_DEF` 老卡兼容 |
+| 硬件 / BIOS | [SnowMod-X99BIOS](https://github.com/snow930/SnowMod-X99BIOS) | Snow X99 定制 BIOS 系列（10 品牌 / 38 款主板 / 39 套方案）：中英对照与批注菜单、全动态鸡血 + IA/CLR/SA 调压、原生 ReBAR、一键刷写与 `_DEF` 老卡兼容 |
 | 本地大模型 | [qwen3.8-flash-next-test](https://github.com/snow930/qwen3.8-flash-next-test) | X99 + AMD ROCm 10 异构双卡本地大模型极限评测（突破 80.2 tok/s）与原生 SVG 动画在线体验 |
 | 影音插件 | [MoeKoeMusic-music-download-plugin](https://github.com/snow930/MoeKoeMusic-music-download-plugin) | MoeKoeMusic 一键下载当前播放音乐插件，支持多音质选择、流式进度、歌词与封面同步保存 |
 | 本地部署工具 | [dsh-turn-metrics](https://github.com/snow930/dsh-turn-metrics) / [zcode-turn-metrics](https://github.com/snow930/zcode-turn-metrics) | 会话级 TTFT / Prefill / Decode 性能指标插件，支持关联本地 `llama-server` 硬件级吞吐与推测解码统计 |
@@ -57,4 +57,5 @@
 ## 同好交流
 
 - 欢迎 X99 主板玩家、TVBoxNG 用户与插件开发者前往 [门户社区页](https://snow930.github.io/community/) 或直接进入 [GitHub Discussions](https://github.com/snow930/snow930.github.io/discussions) 交流踩坑经验。
+- QQ 交流群：**1137521727**（Snow X99 玩家交流，也可在[官网社区页](https://snow930.github.io/community/)查看群号）
 - 需要分享跑分截图、BIOS 配置文件或日志压缩包（`.zip` / `.log` / `.txt`），可直接在 Discussions 发帖拖拽上传附件。
