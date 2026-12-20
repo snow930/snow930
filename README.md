@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
-- [[SnowMod] T8V70 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-T8V70/)
-- [[SnowMod] JY8D4 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-JY8D4/)
-- [[SnowMod] JXV9S (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-JXV9S/)
-- [[SnowMod] T8DV24 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-T8DV24/)
-- [[SnowMod] F8DPV12 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-F8DPV12/)
-- [[SnowMod] ZXD3T101 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-ZXD3T101/)
+- [[SnowMod] X99-CH8-V3.0 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-CH8-V3.0)
+- [[SnowMod] X99-TITANIUM-D3-V1.21 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-TITANIUM-D3-V1.21)
+- [[SnowMod] X99-9D3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-9D3/)
+- [[SnowMod] X99-TF-V7.0 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-TF-V7.0)
+- [[SnowMod] X99-BD4-V1.35 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-BD4-V1.35)
+- [[SnowMod] X99M-GAMING-D4-ARGB (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99M-GAMING-D4-ARGB/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
