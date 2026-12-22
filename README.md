@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
-- [[SnowMod] Angxun-X99-XD4-V2.12 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Angxun-X99-XD4-V2.12)
-- [[SnowMod] Jingyue-X99M-D-D3 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Jingyue-X99M-D-D3/)
-- [[SnowMod] Jingyue-X99I-SERVER (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Jingyue-X99I-SERVER/)
-- [[SnowMod] Huananzhi-X99-CD3-GAMING (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Huananzhi-X99-CD3-GAMING/)
-- [[SnowMod] Aigo-X99M-D4-MAX-V1.0 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Aigo-X99M-D4-MAX-V1.0)
-- [[SnowMod] Koenao-ZX-D3M-V1.2 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Koenao-ZX-D3M-V1.2)
+- [[SnowMod] X99-TF-V3.0 (SnowMod-X99BIOS v5.4)](https://snow930.github.io/changelog/#release-X99-TF-V3.0)
+- [[SnowMod] Koenao-X99-KLX99115 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Koenao-X99-KLX99115/)
+- [[SnowMod] X99-GAMING9 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-GAMING9/)
+- [[SnowMod] Koenao-X99E3-V1.4 (SnowMod-X99BIOS v5.4)](https://snow930.github.io/changelog/#release-Koenao-X99E3-V1.4)
+- [[SnowMod] HSGM-X99-CF4 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-HSGM-X99-CF4/)
+- [[SnowMod] HSGM-X99-PF4 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-HSGM-X99-PF4/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
