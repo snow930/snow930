@@ -38,12 +38,12 @@
 > 以下列表由 GitHub Actions 定时从 [个人门户 RSS](https://snow930.github.io/rss.xml) 自动同步：
 
 <!-- BLOG-POST-LIST:START -->
+- [[SnowMod] X99-P3-V9.01 (SnowMod-X99BIOS v5.5)](https://snow930.github.io/changelog/#release-X99-P3-V9.01)
+- [[SnowMod] X99-P3-V1.6 (SnowMod-X99BIOS v5.5)](https://snow930.github.io/changelog/#release-X99-P3-V1.6)
+- [[SnowMod] TG-X99G581 (SnowMod-X99BIOS v5.5)](https://snow930.github.io/changelog/#release-TG-X99G581/)
+- [[SnowMod] EVGA-X99-FTW-K (SnowMod-X99BIOS v5.5)](https://snow930.github.io/changelog/#release-EVGA-X99-FTW-K/)
+- [[SnowMod] Angxun-X99-QD3-V2.0 (SnowMod-X99BIOS v5.5)](https://snow930.github.io/changelog/#release-Angxun-X99-QD3-V2.0)
 - [[SnowMod] X99-TF-V3.0 (SnowMod-X99BIOS v5.4)](https://snow930.github.io/changelog/#release-X99-TF-V3.0)
-- [[SnowMod] Koenao-X99-KLX99115 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-Koenao-X99-KLX99115/)
-- [[SnowMod] X99-GAMING9 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-X99-GAMING9/)
-- [[SnowMod] Koenao-X99E3-V1.4 (SnowMod-X99BIOS v5.4)](https://snow930.github.io/changelog/#release-Koenao-X99E3-V1.4)
-- [[SnowMod] HSGM-X99-CF4 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-HSGM-X99-CF4/)
-- [[SnowMod] HSGM-X99-PF4 (SnowMod-X99BIOS v5.1)](https://snow930.github.io/changelog/#release-HSGM-X99-PF4/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
